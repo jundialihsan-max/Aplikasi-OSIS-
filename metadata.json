@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Manajemen OSIS",
+  "description": "Aplikasi manajemen OSIS SMP IT UBK Full Day School yang dinamis dan fleksibel untuk program kerja, laporan, notulensi rapat, reward, dan punishment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
